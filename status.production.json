@@ -1,6 +1,6 @@
 {
-  "status": "OUTAGE",
+  "status": "UP",
   "maintenanceMessage": null,
-  "adminMessage": "Roost is currently unavailable as we work on an issue. We’ll have it back up shortly — thanks for your patience!",
-  "residentMessage": "Roost is currently unavailable as we work on an issue. We’ll have it back up shortly — thanks for your patience!"
+  "adminMessage": null,
+  "residentMessage": null
 }
